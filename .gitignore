@@ -1,0 +1,16 @@
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+*.user
+*.suo
+
+# User-specific files
+*.DS_Store
+
+# Rider
+.idea/
+
+# Secrets
+*.secrets.json
